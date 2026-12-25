@@ -12,3 +12,11 @@ Base: Tri-Mind Inbox Claw is pre-existing (submitted OpenClaw 17 Dec 2026). Scam
 ProjectAAL (405 credits) dashboard export, Momen intake shell, Adaption dataset expansion — core logic stays in repo. DevSwarm parked (16 GB RAM minimum, Dell unsuitable).
 
 By Odiwuor Zacharia Omollo, Lordgrim Labs credited.
+
+## Demo
+```bash
+node src/cli.js "Pay training fee via M-Pesa till today, WhatsApp only recruiter, recruiter@gmail.com"
+# score 65, level high, with reasons + safe next steps
+node src/cli.js "Interview invite from hr@safaricom.co.ke, apply via official portal, we do not charge any fee"
+# score 0, level low
+```
